@@ -1,0 +1,1 @@
+The testing should be done page by page according to the file: https://docs.google.com/spreadsheets/d/1R8DXdK4SM8MNk_ocjotQmyyHA9OkzOzAqRQ8sGmYq7o/edit#gid=0
