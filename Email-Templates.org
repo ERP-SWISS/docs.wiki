@@ -24,3 +24,18 @@ style="padding-top: 16px; padding-bottom:15px; background-color: #E7E8EA; font-f
 ```html
 <a href="#" style="background-color: #0F1648; padding: 8px 16px 8px 16px; text-decoration: none; color: #fff; border-radius: 0px; font-size:13px;">Button Name</a>
 ```
+
+
+** If you can't find the template you need, to go the *odoo views* from settings  
+
+[[https://user-images.githubusercontent.com/93922326/208414467-5b8891eb-3b15-4a12-9df4-13fc53d81e70.png]]
+
+Try to search with specific word from your email template, be sure that you select /View Architecture/ mode.
+
+
+Some Examples of the email templates (Links for isla project, if you want to use this in you project just get link after /web...)
+
+[[https://erp-swiss-isla-med.odoo.com/web?debug=1#id=329&menu_id=4&cids=2&action=30&model=ir.ui.view&view_type=form][Mail: Pay Now mail notification template]]
+[[https://erp-swiss-isla-med.odoo.com/web?debug=1#id=3&menu_id=4&cids=2&action=565&model=base.automation&view_type=form][Delayed Stock Recipe]]
+
+
