@@ -11,6 +11,16 @@ If you want to change email templates in odoo you need to follow this steps.
 [[https://user-images.githubusercontent.com/93922326/208410497-273a6618-cce1-4f0c-8dac-b1d24c347f79.png]]
 
 
+** Main Table need to have this styles
+```css
+style="padding-top: 16px; padding-bottom:15px; background-color: #E7E8EA; font-family:Verdana, Arial,sans-serif; color: #454748; width: 100%; border-collapse:separate;"
+```
+
+** If your template has a problem with logo just replace part of the image tag inside the *header*
+```html
+<img t-attf-src="/logo.png?company={{ object.company_id.id }}" style="padding: 0px; margin: 0px; height: auto; width: 80px;" t-att-alt="object.company_id.name">
+```
+** To change button style replace button it with current html inside the *content* 
 ```html
 <a href="#" style="background-color: #0F1648; padding: 8px 16px 8px 16px; text-decoration: none; color: #fff; border-radius: 0px; font-size:13px;">Button Name</a>
 ```
