@@ -1,10 +1,14 @@
 * To change email templates.
  
 If you want to change email templates in odoo you need to follow this steps.
-Login to odoo.sh select you project 
-<img width="1294" alt="Screen Shot 2022-12-19 at 14 38 39" src="https://user-images.githubusercontent.com/93922326/208407303-52c7f983-d1a8-4a6f-9bd8-5867fad8c43f.png">
-
- 
+1. Login to [[Odoo.sh][odoo.sh]] and select your *project* then select your *main branch* and connect to it
+[[https://user-images.githubusercontent.com/93922326/208409867-56e5b9e5-b94d-4676-bd44-01cde2a5191c.png]]
+2. Go to the *Main menu* and click to *settings* and select the *General settings*
+3. Go to the bottom of the webpage and click to activate the developer mode Or just add this part of the link from the end of your main linkd [[web?debug=1#menu_id=4&cids=2&action=90&model=res.config.settings&view_type=form][web?debug=1#menu_id=4&cids=2&action=90&model=res.config.settings&view_type=form]]
+4. Click to "Technical" in a top of the webpage and find Email Templates 
+[[https://user-images.githubusercontent.com/93922326/208410034-b70010bb-1c49-404f-b90d-bc57935597ac.png]]
+5. Select Email that you want to change and then click Edit.
+[[https://user-images.githubusercontent.com/93922326/208410497-273a6618-cce1-4f0c-8dac-b1d24c347f79.png]]
 
 ```html
 <a href="#" style="background-color: #0F1648; padding: 8px 16px 8px 16px; text-decoration: none; color: #fff; border-radius: 0px; font-size:13px;">Button Name</a>
