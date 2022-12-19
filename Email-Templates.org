@@ -10,6 +10,7 @@ If you want to change email templates in odoo you need to follow this steps.
 5. Select Email that you want to change and then click Edit.
 [[https://user-images.githubusercontent.com/93922326/208410497-273a6618-cce1-4f0c-8dac-b1d24c347f79.png]]
 
+
 ```html
 <a href="#" style="background-color: #0F1648; padding: 8px 16px 8px 16px; text-decoration: none; color: #fff; border-radius: 0px; font-size:13px;">Button Name</a>
 ```
