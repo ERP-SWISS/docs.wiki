@@ -1,6 +1,6 @@
 * To change email templates.
  
-If you want to change email templates in odoo you need to follow this steps.
+If you want to change email templates in odoo you need to follow these steps.
 1. Login to [[Odoo.sh][odoo.sh]] and select your *project* then select your *main branch* and connect to it
 [[https://user-images.githubusercontent.com/93922326/208409867-56e5b9e5-b94d-4676-bd44-01cde2a5191c.png]]
 2. Go to the *Main menu* and click to *settings* and select the *General settings*
