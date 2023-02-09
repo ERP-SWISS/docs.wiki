@@ -5,10 +5,10 @@ CLICK!
 ![Снимок экрана 2023-02-09 в 15 14 12](https://user-images.githubusercontent.com/112162278/217797613-9010c3bf-0210-428a-b4b5-ba7b0a159fbd.png)
 
 
-CREATE APP -> CONSUMABLE
+**CREATE APP -> CONSUMABLE**
 ![Снимок экрана 2023-02-09 в 15 16 01](https://user-images.githubusercontent.com/112162278/217797970-d4452fc3-bbca-44a3-a3d0-60ad055c77a8.png)
 
-SET UP INSTAGRAM BASIC DISPLAY
+## # SET UP INSTAGRAM BASIC DISPLAY
 
 REDIRECT URL in 3 field: https://www.elle-pharm.com/instagram/token/redirect 
 ![Снимок экрана 2023-02-09 в 15 27 55](https://user-images.githubusercontent.com/112162278/217800439-b823b2ff-be5e-4d03-bfbc-c84a0c9b5415.png)
@@ -19,9 +19,9 @@ REDIRECT URL in 3 field: https://www.elle-pharm.com/instagram/token/redirect
 ![Снимок экрана 2023-02-09 в 15 21 32](https://user-images.githubusercontent.com/112162278/217799076-ec5f1638-148c-4a80-8778-4cadbfce1f4e.png)
 ![Снимок экрана 2023-02-09 в 15 20 24](https://user-images.githubusercontent.com/112162278/217799127-1a292f8c-7005-4e17-8a86-007d905ea1ba.png)
 **ADD YOUR INSTAGRAM NICKNAME**
-![Снимок экрана 2023-02-09 в 15 22 41](https://user-images.githubusercontent.com/112162278/217799311-d045f6e0-788a-42d2-9ba9-3f2b8a21683c.png)
+ ![Снимок экрана 2023-02-09 в 15 22 41](https://user-images.githubusercontent.com/112162278/217799311-d045f6e0-788a-42d2-9ba9-3f2b8a21683c.png)
 
-CONTINUE in INSTAGRAM
+## CONTINUE in INSTAGRAM
 
 ACCEPT TESTERS INVITE IN INSTAGRAM SETTING
 ![Снимок экрана 2023-02-09 в 15 23 08](https://user-images.githubusercontent.com/112162278/217799590-6fba6683-f9ae-48ea-927e-550aab2575c7.png)
