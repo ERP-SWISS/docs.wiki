@@ -38,7 +38,7 @@ ADD YOUR INSTAGRAM BASIC DISPLAY CREDENTIAL IN ODOO:
 ALLOW SHARING
 ![Снимок экрана 2023-02-09 в 15 26 16](https://user-images.githubusercontent.com/112162278/217800055-26c1f245-873d-4793-b6b6-ce535014ca01.png)
 
-
+# Result
 ![Снимок экрана 2023-02-09 в 15 30 57](https://user-images.githubusercontent.com/112162278/217801099-8df0178a-fded-475e-8687-05837b4195c9.png)
 
 
