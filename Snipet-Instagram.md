@@ -11,6 +11,7 @@ CREATE APP -> CONSUMABLE
 SET UP INSTAGRAM BASIC DISPLAY
 
 REDIRECT URL in 3 field: https://www.elle-pharm.com/instagram/token/redirect 
+![Снимок экрана 2023-02-09 в 15 27 55](https://user-images.githubusercontent.com/112162278/217800439-b823b2ff-be5e-4d03-bfbc-c84a0c9b5415.png)
 
 
 
