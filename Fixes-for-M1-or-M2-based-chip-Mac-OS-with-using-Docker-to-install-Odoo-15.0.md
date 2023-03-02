@@ -1,4 +1,4 @@
-Installation Odoo 15.0 for Mac OS M1 with Docker
+Installation Odoo 15.0 for Mac OS M1 and M1 with Docker
 
 Installing Odoo with Docker helps, when you have M1 or M2 based Mac OS, and some modules don’t work correctly, as example, _webp with Exception ‘cannot import from module _webp’ because of architecture of chip, and you can find error with text 'x86_64', need 'arm64e’.
 
@@ -16,14 +16,12 @@ Step 3. Working image with Python Python 3.9.2: platform : linux/amd64 is nece
 Here's a last example showing you how to
 * mount custom addons located in ./addons
 * use a custom configuration file located in .config/odoo.conf
-Here's a last example showing you how to
-* mount custom addons located in ./addons
-* use a custom configuration file located in .config/odoo.conf
+
 
 Docker image in file [docker-compose.txt](https://github.com/ERP-SWISS/docs/files/10874889/docker-compose.txt), just turn it to .yml format and use.
 
 Step 4. — Running Odoo and PostgreSQL with Docker Compose
-Clicking run on Docker Desktop or docker-compose up, when you are in your docker project directory
+Clicking run on Docker Desktop or docker-compose up, when you are in your docker project directory.
 
 Photo of working docker project in Pycharm
 ￼
