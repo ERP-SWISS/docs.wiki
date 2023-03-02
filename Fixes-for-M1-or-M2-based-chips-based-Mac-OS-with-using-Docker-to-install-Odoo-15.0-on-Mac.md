@@ -6,6 +6,7 @@ About the process of installation there are some useful links, which we will att
   
 Step 1 Installing Docker , check version, example:
 docker --version
+
 Docker version 20.10.22, build 3a2c30b
 
 Step 2  It is assumed that you have already created a Postgres user. 
