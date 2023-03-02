@@ -15,46 +15,16 @@ Step 2  It is assumed that you have already created a Postgres user.
 Step 3. Working image with Python Python 3.9.2: platform : linux/amd64 is necessary in our case. 
 Here's a last example showing you how to
 * mount custom addons located in ./addons
-* use a custom configuration file located in .config/odoo.conf
+* use a custom configuration file located in .config/odoo.conf. 
+
 Here's a last example showing you how to
-* mount custom addons located in ./addons
-* use a custom configuration file located in .config/odoo.conf
-
-
-version: "3.7"
-services:
-    odoo:
-        image: odoo:15.0
-        platform: linux/amd64
-        container_name: odoo15
-        depends_on:
-            - postgresql
-        tty: true
-        stdin_open: true
-        ports:
-            - “your port:your port“ # it may be ’8069:8069’
-        volumes:
-            - ./addons:/mnt/extra-addons
-            - ./conf:/etc/odoo
-        environment:
-            - HOST=postgres12
-    postgresql:
-        image: postgres:12.4
-        container_name: postgres12
-        environment:
-            - POSTGRES_DB={YOUR DB NAME}
-            - POSTGRES_PASSWORD={YOUR PASSWORD}
-            - POSTGRES_USER={YOUR USER}
-      #- PG_DATA=/var/lib/postgresql/data/pgdata
-
-volumes:
- odoo-web-data:
- odoo-db-data:
+Docker image in file docker-compose.txt:
+[docker-compose.txt](https://github.com/ERP-SWISS/docs/files/10874808/docker-compose.txt), turn format of file to docker-compose.yml
 
 Step 4. — Running Odoo and PostgreSQL with Docker Compose
 Clicking run on Docker Desktop or docker-compose up, when you are in your docker project directory
 
-Photo of working docker project in Pycharm
+Photo of working docker project in PyCharm
 <img width="239" alt="docker-compose yml" src="https://user-images.githubusercontent.com/126078189/222518973-1e82ab91-1b1d-44a1-95c2-84f64191db20.png">
 
 ￼
