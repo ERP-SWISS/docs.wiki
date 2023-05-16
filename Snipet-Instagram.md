@@ -50,12 +50,12 @@ ACTIVATE ACTION FOR DOWNLOAND INSTA IMAGES:
 ADD CODE IN TEMPLATE!
 
 
-<t t-set="images" t-value="website.get_insta_images()"/>
-                                        <t t-foreach="images" t-as="img">
-                                            <a class="instagram_image_item" target="_blank" t-att-href="website.social_instagram">
-                                               <span t-field="img.img" t-options="{'widget': 'image', 'resize': '65x65'}"/>
-                                            </a>
-</t>
+`<t t-set="images" t-value="website.get_insta_images()"/>`
+                                        `<t t-foreach="images" t-as="img">`
+                                            `<a class="instagram_image_item" target="_blank" t-att-href="website.social_instagram">`
+                                               `<span t-field="img.img" t-options="{'widget': 'image', 'resize': '65x65'}"/>`
+                                            `</a>`
+`</t>`
 
 
 
