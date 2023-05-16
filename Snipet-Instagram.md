@@ -48,6 +48,8 @@ ACTIVATE ACTION FOR DOWNLOAND INSTA IMAGES:
 ![Снимок экрана 2023-05-16 в 15 03 24](https://github.com/ERP-SWISS/docs/assets/112162278/ebbe75c4-7656-4cc8-aa19-55b6c17e64c3)
 
 ADD CODE IN TEMPLATE!
+
+
 <t t-set="images" t-value="website.get_insta_images()"/>
                                         <t t-foreach="images" t-as="img">
                                             <a class="instagram_image_item" target="_blank" t-att-href="website.social_instagram">
